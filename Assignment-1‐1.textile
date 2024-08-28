@@ -102,4 +102,11 @@ Summary
 82.213.8.0 mask 255.255.240.0 is 82.213.8.0/20
 
 
+***
+
+To determine the Network ID and Host ID for each IP address, we use the network mask and the IP address. The Network ID is derived by performing a bitwise AND operation between the IP address and the network mask. The Host ID is obtained by subtracting the Network ID from the IP address.
+
+Links:
+https://www.geeksforgeeks.org/what-is-network-id-and-host-id-in-ip-addresses/
+
 
