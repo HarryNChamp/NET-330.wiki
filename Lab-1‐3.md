@@ -13,3 +13,7 @@ Server: 192.168.1.10, 255.255.255.0, with a default gateway of 192.168.1.1
 Ping:
 ![image](https://github.com/user-attachments/assets/fba7cc02-dc4f-4690-9b7a-f3f85fb5afa4)
 
+To simulate traffic on the network, go to the laptop and click "Web Browser" and type in the IP address of your server. Then click simulation on the bottom right to show the traffic details.
+
+Screenshot of HTTP Packet
+![image](https://github.com/user-attachments/assets/f7800fe6-6c4f-4579-b997-70c3667c903c)
