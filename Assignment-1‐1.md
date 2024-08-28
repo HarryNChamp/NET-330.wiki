@@ -62,3 +62,44 @@ Summary:
 129 in binary: 10000001
 216 in binary: 11011000
 Each octet is represented by 8 bits in binary, and each bit corresponds to a place value (128, 64, 32, 16, 8, 4, 2, 1) depending on whether it is set to 1 or 0.
+
+
+***
+
+1. Network: 132.56.64.0 Mask: 255.255.248.0
+Convert the subnet mask to binary:
+255.255.248.0
+
+11111111.11111111.11111000.00000000
+Count the number of 1s:
+
+There are 21 1s in the subnet mask.
+CIDR Notation: 132.56.64.0/21
+
+2. Network: 212.12.8.128 Mask: 255.255.255.224
+Convert the subnet mask to binary:
+255.255.255.224
+
+11111111.11111111.11111111.11100000
+Count the number of 1s:
+
+There are 27 1s in the subnet mask.
+CIDR Notation: 212.12.8.128/27
+
+3. Network: 82.213.8.0 Mask: 255.255.240.0
+Convert the subnet mask to binary:
+255.255.240.0
+
+11111111.11111111.11110000.00000000
+Count the number of 1s:
+
+There are 20 1s in the subnet mask.
+CIDR Notation: 82.213.8.0/20
+
+Summary
+132.56.64.0 mask 255.255.248.0 is 132.56.64.0/21
+212.12.8.128 mask 255.255.255.224 is 212.12.8.128/27
+82.213.8.0 mask 255.255.240.0 is 82.213.8.0/20
+
+
+
