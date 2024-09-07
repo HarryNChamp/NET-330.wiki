@@ -1,0 +1,19 @@
+Enable Mode: enable
+Global Config Mode: configure terminal
+
+Useful commands:
+
+Vlans:
+(config) vlan _x_ (Creates Vlan with designated number)
+(config-vlan) name [insert name] (Creates Vlan with this name)
+(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
+
+Interfacing Ports:
+(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+(config-if) ip address xxx.xxx.xxx.xxx xxx.xxx.xxx.xxx
+
+Trunks:
+(config-if)# switchport mode trunk (switches to a trunk port for whatever you are interfacing)
+(config-if)# switchport trunk allowed vlan 100,110,130,140 (Sets the vlans allowed on the trunk)
+
+
