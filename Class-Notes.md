@@ -7,3 +7,5 @@ Subnet table:
 ![image](https://github.com/user-attachments/assets/cf57dc85-9e4a-458c-864d-cf9322967089)
 
 [Cidr Cheat Sheet](https://pbxbook.com/other/cidrcheat.html)
+
+# DHCP (Dynamic Host Configuration Protocol)
