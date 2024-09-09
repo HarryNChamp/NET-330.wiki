@@ -61,6 +61,19 @@ DORA
     
 * Acknowledge: Server sends acknowledgement to client that the lease was accepted. 
 
+**DHCP Renewal:** Process for client to request continued use(renewal) of its lease.
+
+**DHCP Rebinding: If the server does not respond to the client's renewal requests, we eventually reach the rebinding phase.**
+
+**DHCP Expiration: If no server responds before the lease ends, the lease expires and the IP is released.**
+
+
+
+
+
+
+
+
 
 
 
