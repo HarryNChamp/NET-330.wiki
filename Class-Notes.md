@@ -34,13 +34,21 @@ How does a group of system reach DHCP if they're on a different subnet?
 
 * Key Fields of a DHCP Header: 
     *Operation Code: Indicates if this is a request or a reply
+    
     *Hardware Type: Type of HW address
+    
     *Hardware Length: Length of HW address
+    
     *Transaction ID: Random number used to pair requests and replies (since UDP is connectionless)
+    
     *Client IP Address: Eventual client IP
+    
     *Your IP Address: Offered client IP
+   
     *Server IP Address: IP of DHCP server
+   
     *Gateway IP Address: Default gateway IP
+    
     *Client Hardware Address: Client's MAC
 
  
