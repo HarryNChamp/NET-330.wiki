@@ -51,7 +51,17 @@ How does a group of system reach DHCP if they're on a different subnet?
     
     *Client Hardware Address: Client's MAC
 
- 
+DORA
+
+* Discover: Client attempts to discover a DHCP server
+    
+* Offer: IP lease offer from server to client
+    
+* Request: Client requests to use the IP lease sent by the server
+    
+* Acknowledge: Server sends acknowledgement to client that the lease was accepted. 
+
+
 
 
 
