@@ -12,4 +12,41 @@ Subnet table:
 
 # DHCP (Dynamic Host Configuration Protocol)
 
+* How does a computer receive and IP Address?
+    * Statically: Manually entered by the admin
+    * Dynamically: Automatically assigned by the network 
+
+* DHCP is used to automatically assign IP Addresses
+
+* Information needed for DHCP:
+    * IP Address
+    * Subnet
+    * Default Gateway/Router
+    * DNS Server Address
+
+DHCP is essentially like walking around a city and asking everyone for directions on where to go.
+
+* Client has no idea what network it's on, so it sends out a broadcast asking for help.
+    * If DHCP hears this broadcast it will respond with an IP address that the client can use.
+
+How does a group of system reach DHCP if they're on a different subnet?
+* You can get the router to forward it to the IP address of the DHCP server.
+
+* Key Fields of a DHCP Header: 
+    *Operation Code: Indicates if this is a request or a reply
+    *Hardware Type: Type of HW address
+    *Hardware Length: Length of HW address
+    *Transaction ID: Random number used to pair requests and replies (since UDP is connectionless)
+    *Client IP Address: Eventual client IP
+    *Your IP Address: Offered client IP
+    *Server IP Address: IP of DHCP server
+    *Gateway IP Address: Default gateway IP
+    *Client Hardware Address: Client's MAC
+
+ 
+
+
+
+
+
 
