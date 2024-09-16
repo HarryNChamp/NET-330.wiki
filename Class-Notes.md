@@ -67,12 +67,28 @@ DORA
 
 **DHCP Expiration: If no server responds before the lease ends, the lease expires and the IP is released.**
 
+When making an environment, what do we need to plan for?
+* Physical equipment:
+    * Switches
+    * Routers
+    * Servers for central services (DHCP, DNS)
+    * Cabling
+    * Wireless
+* Equipment placement and connectivity
+* Ip Addressing and subnet design
+* Network security and segmentation
 
-
-
-
-
-
+Hierarchical Internetworking Model: 
+Multi-tier architecture divides enterprise networks into three or four layers:
+* Border
+    * Connect to Internet (Routing/Layer 3)
+* Core
+    * Dumb and Fast (Switching/Layer 2)
+* Distribution:
+    * Smart! (Routing/Layer 3)
+* Access (or Edge) Layer
+    * Wireless AP's and Switches
+    * Access VLANs (Layer 2)
 
 
 
