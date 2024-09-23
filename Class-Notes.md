@@ -90,6 +90,20 @@ Multi-tier architecture divides enterprise networks into three or four layers:
     * Wireless AP's and Switches
     * Access VLANs (Layer 2)
 
+To make sure that we don't have to remember the IP address of every website we visit, we use DNS. 
+
+DNS Hierarchy:
+    * Root server
+        * Top-Level-Domain Servers (TLD) 
+            * Authoritative Servers
+
+* Root Server
+   Authoritative name servers that serve the DNS root zone
+
+* TLD Servers
+    * Responsible for domains like .com, .net, .org, .gov
+
+
 
 
 
