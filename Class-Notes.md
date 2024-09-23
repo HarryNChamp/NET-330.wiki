@@ -103,6 +103,22 @@ DNS Hierarchy:
 * TLD Servers
     * Responsible for domains like .com, .net, .org, .gov
 
+Using nslookup to view servers at each level
+
+C:/> nslookup set type=ns
+using '.' will return the root server names/IPs
+using 'edu.' will return the .edu TDP server names/IPs
+using 'champlain.edu.' will return the champlain.edu DNS server IP
+
+DNS has two methods of resolution, iterative and recursive.
+
+When a client sends an iterative request to a name server, the server responds with the name of another server that has that info
+
+With recursive resolution, a client sends a request to a server and that server sends requests to other servers to find the necessary records. It then returns them to the client.
+
+* Not all servers support recursion. 
+
+
 
 
 
