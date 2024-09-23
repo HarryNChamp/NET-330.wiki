@@ -1,4 +1,4 @@
-This lab used a lot of basics, and 
+This lab used a lot of basics for setting up this environment, but introduced some new factors such as multiple in person switches.
 
 In depth lab notes:
 # Lab 4-1: Small Enterprise Class Lab (NET-330) - Notes
@@ -9,7 +9,7 @@ In depth lab notes:
 - **Groups:** West, Central, Yonder, and East.
 - Each group is responsible for configuring and managing their own Distribution Area.
 
-### Equipment Required for Each Group
+### Equipment Required for this lab
 - 3 Cisco 3750 Switches.
 - 3 Power Cables.
 - 1 Console Cable.
@@ -19,7 +19,7 @@ In depth lab notes:
   - 2 booted to Kali with USB tokens (Clinic and Admin PCs).
 - Each student must have note-taking materials.
 
-### Lab Goals
+### Goals:
 - Establish and configure VLANs for different departments (Clinic and Admin) across all groups.
 - Implement trunking, routing, and switch configurations for connectivity across VLANs.
 
@@ -103,4 +103,3 @@ In depth lab notes:
    - `del flash:vlan.dat`.
 4. Reboot the switch with `boot`.
 
-This comprehensive guide will help ensure successful completion of the lab objectives and configurations.
