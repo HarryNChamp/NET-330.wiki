@@ -1,3 +1,6 @@
+Major errors:
+had an error that said "Native VLAN mismatch", fixed it by doing:
+
 # Hospital Network Lab - Quick Reference Notes
 
 ## Subnets & VLANs
