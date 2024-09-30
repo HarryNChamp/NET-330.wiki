@@ -28,5 +28,13 @@ Assigning Access Ports:
    interface range FastEthernet0/1 - 6
    switchport mode access
    switchport access vlan 100
+   ```
+
+To assign DHCP:
+   ```bash
+   ip dhcp pool Clinic
+   network 10.17.0.0 255.255.254.0
+   default-router 10.17.0.1
+   ```
 
 
