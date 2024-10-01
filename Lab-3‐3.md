@@ -26,6 +26,12 @@ When all is said and done, just click add.
 * ip helper-address <DHCP-Server-IP> for FacStaff VLAN 100.
 * Repeat for Student VLAN 110, Lab1 VLAN 130, and Lab2 VLAN 140.
 
+### Testing
+
+***
+
+Connect a workstation to the core switch being tested and enable DHCP on them, and check to see if DHCP got them an IP and Subnet.
+
 
 
 
