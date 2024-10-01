@@ -1,5 +1,13 @@
 Major errors:
-had an error that said "Native VLAN mismatch", fixed it by doing:
+had an error that said "Native VLAN mismatch", fixed it by doing: 
+`enable
+ config t
+ interface vlan 1 
+ no ip address`
+
+I also had an error where DHCP wouldn't be assigned, it ended up being that VLAN ips were configured on all switches (just needs to be on the router).
+
+Another error I had is where DHCP would be assigned, but vlans could not communicate with each other
 
 # Hospital Network Lab - Quick Reference Notes
 
@@ -39,5 +47,13 @@ To assign DHCP:
    network 10.17.0.0 255.255.254.0
    default-router 10.17.0.1
    ```
+
+To configure DNS:
+   ```bash 
+   ip address 10.17.7.3 255.255.255.0
+   default gateway 10.17.7.1```
+Then create A records for:
+* dhcp.station13.com type A Record 
+* ns.station13.com type A Record
 
 
