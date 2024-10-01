@@ -59,10 +59,11 @@ Then, create A records for:
 * ns.station13.com type A Record
 
 Common Pitfalls:
-*Incorrect Trunk Configuration: Ensure the trunk is allowing all VLANs.
 
-*No Routing Between VLANs: Ensure inter-VLAN routing is enabled on the router (or multilayer switch).
+* Incorrect Trunk Configuration: Ensure the trunk is allowing all VLANs.
 
-*DHCP Helper Address: Without a helper address, clients may get DHCP, but routing won't work.
+* No Routing Between VLANs: Ensure inter-VLAN routing is enabled on the router (or multilayer switch).
 
-*Access Ports Misconfigured: Ensure edge devices are connected to the correct VLANs using access ports.
+* DHCP Helper Address: Without a helper address, clients may get DHCP, but routing won't work.
+
+* Access Ports Misconfigured: Ensure edge devices are connected to the correct VLANs using access ports.
