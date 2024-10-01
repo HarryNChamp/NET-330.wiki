@@ -52,7 +52,8 @@ To configure DNS:
    ```bash 
    ip address 10.17.7.3 255.255.255.0
    default gateway 10.17.7.1```
-Then create A records for:
+
+Then, create A records for:
 * dhcp.station13.com type A Record 
 * ns.station13.com type A Record
 
