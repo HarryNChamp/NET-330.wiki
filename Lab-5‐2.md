@@ -1,13 +1,7 @@
-# Tech Journal: Configuring PAT in Cisco Packet Tracer
-
-## Date: [Insert Date]
-## Author: [Your Name]
+# Tech Journal: Configuring PAT in Packet Tracer
 
 ### Objective
 To configure Port Address Translation (PAT) on a Cisco router using Cisco Packet Tracer and to understand the use of Simulation Mode and protocol filters for network analysis.
-
-### Tools Required
-- Cisco Packet Tracer
 
 ### Network Topology
 - A simple network with:
