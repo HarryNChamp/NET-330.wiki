@@ -1,0 +1,15 @@
+VLAN setup:
+## Setting up VLANs
+
+| Router Section       | CLI Command                        |
+|----------------------|------------------------------------|
+| `router(config)#`    | `int vlan 5`                       |
+| `router(config-if)#` | `Ip address 172.16.5.1 255.255.255.0` |
+| `router(config)#`    | `int vlan 6`                       |
+| `router(config-if)#` | `Ip address 172.16.6.1 255.255.255.0` |
+| `router(config)#`    | `int vlan 10`                      |
+| `router(config-if)#` | `Ip address 172.16.10.2 255.255.255.0` |
+
+## Setting up OSPF
+
+### MultiLayer Switch
