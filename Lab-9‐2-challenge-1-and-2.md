@@ -12,7 +12,7 @@ VLAN setup:
 
 ## Setting up OSPF
 
-### MultiLayer Switch
+
 
 ## Setting up OSPF
 
