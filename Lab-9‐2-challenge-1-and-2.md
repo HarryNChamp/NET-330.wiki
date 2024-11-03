@@ -10,7 +10,6 @@ VLAN setup:
 | `router(config)#`    | `int vlan 10`                      |
 | `router(config-if)#` | `Ip address 172.16.10.2 255.255.255.0` |
 
-## Setting up OSPF
 
 
 
