@@ -48,3 +48,24 @@ VLAN setup:
 | Device     | CLI Command                                                                 |
 |------------|-----------------------------------------------------------------------------|
 | BTV Router | - `Router(config)#int fa0/1`<br>- `Router(config-if)#ip address 192.168.2.2 255.255.255.252`<br>- `Router(config-if)#no shut`<br>- `Router(config-if)#exit`<br>- `Router(config)#ip route 0.0.0.0 0.0.0.0 192.168.2.1`<br>- `Router(config)#exit`<br>- `Router#write memory`<br>- `Router(config)#router ospf 1`<br>- `Router(config-router)#default-information originate`<br>- `Router(config-router)#exit`<br>- `Router(config)#router bgp 3033`<br>- `Router(config-router)#network 172.16.0.0 mask 255.255.255.0`<br>- `Router(config-router)#network 172.16.10.0 mask 255
+
+
+***
+
+
+1. Inter-domain Routing: BGP is used to route data between different autonomous systems (AS), which are large networks or group of networks under a common administration.
+Path Vector Protocol: BGP maintains the path information that gets updated dynamically as the network topology changes. This helps in avoiding routing loops.
+3. Scalability: BGP is designed to handle a large number of routes, making it suitable for the vast and complex structure of the internet.
+4. Policy-based Routing: BGP allows network administrators to define routing policies that can influence the path selection process. This is done using attributes like AS-path, next-hop, and local preference.
+Reliability: BGP uses TCP (Transmission Control Protocol) for reliable delivery of routing information.
+Route Aggregation: BGP supports route aggregation, which helps in reducing the size of routing tables by summarizing multiple routes into a single route.
+How BGP Works:
+Establishing Connections: BGP peers (routers) establish a TCP connection on port 179 to exchange routing information.
+Exchange of Routes: Once the connection is established, BGP routers exchange full routing tables initially and then only send updates as changes occur.
+Path Selection: BGP selects the best path based on various attributes like AS-path length, origin type, and MED (Multi-Exit Discriminator).
+Route Advertisement: BGP advertises routes to its peers, which can be accepted or rejected based on the policies configured.
+Use Cases:
+Internet Service Providers (ISPs): BGP is extensively used by ISPs to manage traffic between different networks.
+Large Enterprises: Organizations with multiple connections to the internet use BGP for redundancy and load balancing.
+Content Delivery Networks (CDNs): CDNs use BGP to optimize the delivery of content by selecting the best paths.
+BGP is a complex but essential protocol that ensures data can be routed efficiently and reliably across the global internet.
