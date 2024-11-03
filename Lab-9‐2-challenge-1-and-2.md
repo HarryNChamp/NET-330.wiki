@@ -1,4 +1,4 @@
-## Challenge 1
+## Challenge 1:
 VLAN setup:
 ## Setting up VLANs
 
