@@ -119,10 +119,31 @@ With recursive resolution, a client sends a request to a server and that server 
 * Not all servers support recursion. 
 
 
+## Why do we segment networks?
+* Reduce size of broadcast domains
+* Restrict unnecessary traffic crossing long distance and/or slow links
+* General Security
 
+One of the primary rules of InfoSEC is least privilege
+* Providing network access to servers/services introduces risk, therefore, limit access to only those remote systems that need it.
 
+If a system is not connected to any network or is on a private network, you would use network connections and routing devices to control access to a system. 
 
+* Network Defense Techniques
+   * Network Address Translation (NAT)
+   * Access Control Lists (ACL)
+   * Firewalls
 
+* Planning/Layout Solutions
+   * Network Zoning
+
+**Network-based Defenses: Access Control**
+
+* Routers- devices that "route" traffic between different networks
+   * Can create routing rule to control which networks can communicate
+   * Can create Access Control Lists (ACLs) to drop certain types of traffic
+      * Spoofed addresses
+      * Certain protocols
 
 
 
