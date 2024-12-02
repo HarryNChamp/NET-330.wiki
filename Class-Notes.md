@@ -200,7 +200,22 @@ Network vs. Server/Service Load Balancing
     * Headers
     * Content and other tags/metadata
 
+** SLB and Security **
+* Zoning 
+    * Load-Balancers allow backend servers to be protected behind firewalls on private VLANs
+    * End users don't connect directly to server - but have to pass through the load balancer
+    * Reduces exposed attack surface on the backend servers
+* DoS and other protections
+    * Advances Load-Balancers can offer protections against resource exhaustion of servers and other DoS techniques
+    * Layer 7 inspection allows for integration with application firewalls
 
-
+**SSL/TLS Offload** 
+    * Many Load-Balancers provide SSL/TLS "offload"
+    * Allows servers to focus on their primary services
+    * Why?
+        * SSL/TLS can be processor intensive
+        * Allows servers to focus on their primary services
+        * LB's can have optimized hardware modules to handle encryption quickly
+        * Minimal risk if the links between LB and servers are physically secured
 
 
