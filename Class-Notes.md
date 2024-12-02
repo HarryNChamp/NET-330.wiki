@@ -182,5 +182,25 @@ Network vs. Server/Service Load Balancing
     * Highly customizable and widely-used in modern enterprises
     * Performance, security, elasticity, redundancy all popular reasons
 
+** Layer 3 - SLB **
+* Layer 3 SLB only uses the IP addresses of different servers
+* DNS RoundRobin is an example of Layer 3 SLB
+
+** Layer 4 - SLB **
+* Layer 4 SLB only uses the IP addresses of different servers
+* Layer 4 SLB usually uses dedicated load-balancer systems
+* Load Balancers host "Virtual IPS" with the IP and port that end users use to access a server
+* The Load-balancer than brokers the connection with a server in the "backend" or "pool"
+
+** Layer 7 - SLB **
+*Layer 7 Load-Balancer do Full-Packet Inspection
+
+*Why?
+    * Make decisions based on URLs and/or
+    * Headers
+    * Content and other tags/metadata
+
+
+
 
 
