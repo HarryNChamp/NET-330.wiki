@@ -145,5 +145,42 @@ If a system is not connected to any network or is on a private network, you woul
       * Spoofed addresses
       * Certain protocols
 
+** Load-Balancing Concepts **
+* Distribution of workload across multiple computing resources
+
+*Can load-balance many resources including
+    * network links
+    * computers/servers
+    * CPUs
+    * disk drives
+
+**Why would you load balance?**
+* Efficiency
+    * Optimize resource use
+* Performance
+    * Maximize throughput
+    * Improve performance
+* Availability  
+    * Minimize overload of single resource
+    * Increase availability through redundancy
+* Elasticity
+    * Grow services based on demand
+* Security 
+    * Resource isolation and protection 
+    * Supports "zoning" efforts
+
+Network vs. Server/Service Load Balancing
+
+* Network Load-Balancing
+    * Balance traffic across network links
+    * Handled with routing and other protocols
+    * Provides redundancy
+    * Provides link selection based on criteria
+
+* Server/Service Load Balancing (SLB)
+    * Providing a single service using multiple servers on the back-end
+    * Highly customizable and widely-used in modern enterprises
+    * Performance, security, elasticity, redundancy all popular reasons
+
 
 
